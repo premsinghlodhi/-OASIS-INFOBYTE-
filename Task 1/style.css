@@ -1,0 +1,125 @@
+/* Global reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Poppins, sans-serif;
+}
+
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: 0.4s;
+  background: linear-gradient(135deg, #1f1f1f, #000000);
+}
+
+.light-mode {
+  background: linear-gradient(135deg, #e0e0e0, #ffffff);
+}
+
+/* Glass effect container */
+.glass {
+  backdrop-filter: blur(12px);
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 20px;
+  padding: 25px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  box-shadow: 0 0 35px rgba(0,0,0,0.5);
+}
+
+.calculator {
+  width: 330px;
+}
+
+#display {
+  width: 100%;
+  height: 70px;
+  border: none;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  background: rgba(0,0,0,0.7);
+  color: #0f0;
+  font-size: 30px;
+  text-align: right;
+  padding: 15px;
+  letter-spacing: 2px;
+  box-shadow: inset 0 0 10px rgba(0,255,0,0.4);
+}
+
+/* Buttons Grid */
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+}
+
+/* Standard Button Styles */
+.btn {
+  padding: 18px;
+  border: none;
+  font-size: 20px;
+  border-radius: 10px;
+  cursor: pointer;
+  background: rgba(255,255,255,0.1);
+  color: #fff;
+  transition: 0.25s;
+  box-shadow: 0 0 10px rgba(255,255,255,0.1);
+}
+
+.btn:hover {
+  transform: scale(1.08);
+  box-shadow: 0 0 20px rgba(0,255,255,0.7);
+}
+
+/* Operator Buttons */
+.operator {
+  background: rgba(0, 200, 255, 0.4);
+}
+
+.operator:hover {
+  box-shadow: 0 0 20px cyan;
+}
+
+/* Action Buttons */
+.action {
+  background: rgba(255, 60, 60, 0.6);
+}
+
+.action:hover {
+  box-shadow: 0 0 20px red;
+}
+
+/* Equal Button */
+.equal {
+  background: rgba(0,255,0,0.6);
+}
+
+.equal:hover {
+  box-shadow: 0 0 20px lime;
+}
+
+.zero {
+  grid-column: span 2;
+}
+
+/* Theme Toggle Button */
+.theme-toggle {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  padding: 12px 16px;
+  border: none;
+  background: #fff;
+  color: #000;
+  cursor: pointer;
+  border-radius: 50px;
+  font-size: 20px;
+  box-shadow: 0 0 10px rgba(255,255,255,0.6);
+}
+
+.light-mode .theme-toggle {
+  background: #000;
+  color: #fff;
+}

@@ -1,0 +1,44 @@
+ 
+
+
+
+“Hey everyone!
+Welcome back to the channel.
+Today, we’re building a simple but super useful To-Do List App using HTML, CSS, and JavaScript.
+You’ll learn how to add tasks, mark them as complete, delete them, and even save them so they stay after refreshing the page — all using Local Storage.
+Let’s jump right in!”
+“Here’s what the final project looks like.
+We can type a task — hit Add — and it appears in the list.
+Click the check button to mark it as done ✅, or the bin icon 🗑️ to remove it.
+And even if I refresh the page, the tasks are still here — thanks to Local Storage!
+Now let’s see how to build this step by step.”
+“Alright, let’s create a new folder called todo-app, and inside it, we’ll make three files:
+ index.html
+ style.css
+ script.js
+
+In the HTML file, we’ll add the basic structure for our app — a heading, an input box to add new tasks, a button, and an empty list to display them.”
+“This is the simple structure that our JavaScript will later control.”
+
+“Now let’s make it look clean and modern.
+In the style.css, I’m giving the app a white card layout with rounded corners and a subtle shadow.
+I’m also styling the input, button, and list items so it feels interactive.”
+“Nothing fancy, just clean UI that’s easy on the eyes.”
+“Now the fun part — JavaScript!
+We’ll first grab our elements — the input, button, and list.”
+“When the Add button is clicked, we’ll check if the input isn’t empty.
+Then we create a new list item dynamically — that’s a <li> element — add the task text, plus two buttons: one to mark complete and one to delete.”
+To make a task complete, we’ll toggle a CSS class called completed which adds a line-through style.
+And to delete, we’ll just remove that list item.”
+“Finally, we’ll store everything in localStorage, so even after refreshing, your to-dos stay saved.”
+
+Let’s test it one more time — I’ll add a few tasks, mark one as done, delete another… and refresh the page — yep, everything works perfectly!
+
+This project is simple but powerful — you learned DOM manipulation, event handling, and Local Storage, which are key for front-end developers.
+
+If you found this helpful, hit that like button , subscribe for more project walkthroughs, and comment below what I should build next — maybe a Notes App or Weather Dashboard?
+
+See you in the next video !”
+
+
+
